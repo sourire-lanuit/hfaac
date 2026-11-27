@@ -6,6 +6,7 @@
 #include <iomanip>
 #include <sstream>
 #include <random>
+#include <vector>
 
 void sha256(const std::string& input, uint32_t state[8]);
 std::string sha256_hex(const std::string& input);
@@ -21,5 +22,9 @@ long long preim_seq(const std::string& base, int bits, int max_log, std::ostream
 long long preim_rand(const std::string& base, int bits, std::mt19937_64& range, int max_log, std::ostream* log) ;
 long long bday_seq(const std::string& base, int bits, int max_log, std::ostream* log);
 long long bday_rand(const std::string& base, int bits, std::mt19937_64& range, int max_log, std::ostream* log);
+
+double mean(const std::vector<long long>& v);
+double variance(const std::vector<long long>& v);
+double interval(const std::vector<long long>& v);
 
 #endif

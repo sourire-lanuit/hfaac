@@ -1,5 +1,4 @@
 #include "Header.h"
-#include <vector>
 
 static inline uint32_t rotr(uint32_t x, int n){
     return (x >> n) | (x << (32 - n));
