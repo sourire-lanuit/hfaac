@@ -1,0 +1,20 @@
+Preimage, sequential
+Mean: 119797.00
+Variance: 0.00
+Confidence interval: [119797.00; 119797.00]
+
+Preimage, random
+Mean: 81189.50
+Variance: 8130092136.21
+Confidence interval: [63300.36; 99078.64]
+
+Birthday, sequential
+Mean: 137477.00
+Variance: 0.00
+Confidence interval: [137477.00; 137477.00]
+
+Birthday, random
+Mean: 91449.36
+Variance: 1609546017.85
+Confidence interval: [83489.72; 99409.00]
+
