@@ -1,20 +1,20 @@
 Preimage, sequential
-Mean: 119797.00
-Variance: 0.00
-Confidence interval: [119797.00; 119797.00]
+Mean: 67743.30
+Variance: 3930100785.20
+Confidence interval: [55305.50; 80181.10]
 
 Preimage, random
-Mean: 81189.50
-Variance: 8130092136.21
-Confidence interval: [63300.36; 99078.64]
+Mean: 71905.06
+Variance: 7309850273.63
+Confidence interval: [54942.32; 88867.80]
 
 Birthday, sequential
-Mean: 137477.00
-Variance: 0.00
-Confidence interval: [137477.00; 137477.00]
+Mean: 82615.93
+Variance: 2068934802.75
+Confidence interval: [73591.60; 91640.26]
 
 Birthday, random
-Mean: 91449.36
-Variance: 1609546017.85
-Confidence interval: [83489.72; 99409.00]
+Mean: 80046.37
+Variance: 1918360980.86
+Confidence interval: [71356.63; 88736.11]
 

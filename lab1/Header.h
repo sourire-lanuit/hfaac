@@ -11,7 +11,7 @@
 void sha256(const std::string& input, uint32_t state[8]);
 std::string sha256_hex(const std::string& input);
 uint16_t sha256_to16(const std::string& input);
-uint16_t sha256_trun32(const std::string& input);
+uint32_t sha256_trun32(const std::string& input);
 
 uint32_t trunc(const std::string& mess, int bits);
 std::string whole_hash(const std::string& mess, int bits);

@@ -93,7 +93,7 @@ uint16_t sha256_to16(const std::string& input) {
     return static_cast<uint16_t>(state[7] & 0xFFFF);
 }
 
-uint16_t sha256_trun32(const std::string& input) {
+uint32_t sha256_trun32(const std::string& input) {
     uint32_t state[8];
     sha256(input, state);
     return state[7];

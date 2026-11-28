@@ -40,13 +40,13 @@ int main() {
     log << "Hash: " << whole_hash(preimg_mess, preimg_bit) << "\n\n";
 
     for (int run = 0; run < runs; run++) {
-        std::string base = (run == 0) ? preimg_mess : random_mess(preimg_mess, range);
+        std::string base_pr = (run == 0) ? preimg_mess : random_mess(preimg_mess, range);
         std::ostream* l = (run == 0) ? &log : 0;
 
         if (run == 0) log << "--- Preimage sequential ---\n";
-        long long a = preim_seq(preimg_mess, preimg_bit, max_log, l);
+        long long a = preim_seq(base_pr, preimg_bit, max_log, l);
         if (run == 0) log << "Total: " << a << "\n\n--- Preimage random ---\n";
-        long long b = preim_rand(preimg_mess, preimg_bit, range, max_log, l);
+        long long b = preim_rand(base_pr, preimg_bit, range, max_log, l);
         if (run == 0) log << "Total: " << b << "\n\n";
 
         preimg_seq.push_back(a);
@@ -60,12 +60,13 @@ int main() {
     log << "Hash: " << whole_hash(bday_mess, bday_bit) << "\n\n";
 
     for (int run = 0; run < runs; run++) {
+        std::string base_bd = (run == 0) ? bday_mess : random_mess(bday_mess, range);
         std::ostream* l = (run == 0) ? &log : 0;
 
         if (run == 0) log << "--- Birthday sequential ---\n";
-        long long a = bday_seq(bday_mess, bday_bit, max_log, l);
+        long long a = bday_seq(base_bd, bday_bit, max_log, l);
         if (run == 0) log << "Total: " << a << "\n\n--- Birthday random ---\n";
-        long long b = bday_rand(bday_mess, bday_bit, range, max_log, l);
+        long long b = bday_rand(base_bd, bday_bit, range, max_log, l);
         if (run == 0) log << "Total: " << b << "\n\n";
 
         brthd_seq.push_back(a);
